@@ -20,3 +20,4 @@ jobs:
           python-version: '3.11'
 
       - name: Run hello.py
+        run: python hello.py
